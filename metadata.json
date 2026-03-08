@@ -1,0 +1,7 @@
+{
+  "name": "VoxFinance - Voice-First Personal Finance",
+  "description": "A modern, hands-free personal finance manager that uses AI to understand voice commands for tracking expenses, income, and budgets.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
